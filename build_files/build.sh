@@ -27,6 +27,7 @@ dnf5 install -y \
      chicken \
      chicken-libs \
      chromium \
+     clisp \
      desktop-backgrounds-kde \
      dictd \
      dictd-server \
