@@ -13,8 +13,8 @@ cp -avf "/ctx/system_files"/. /
 # https://mirrors.rpmfusion.org/mirrorlist?path=free/fedora/updates/43/x86_64/repoview/index.html&protocol=https&redirect=1
 
 # Enable and install OpenH264 first, to help Firefox get installed.
-dnf5 config-manager setopt fedora-cisco-openh264.enabled=1
-dnf5 install -y gstreamer1-plugin-openh264 mozilla-openh264
+#dnf5 config-manager setopt fedora-cisco-openh264.enabled=1
+#dnf5 install -y gstreamer1-plugin-openh264 mozilla-openh264
 
 # this installs a package from fedora repos
 dnf5 install -y \
