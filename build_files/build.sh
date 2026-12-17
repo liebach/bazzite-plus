@@ -12,6 +12,10 @@ cp -avf "/ctx/system_files"/. /
 # List of rpmfusion packages can be found here:
 # https://mirrors.rpmfusion.org/mirrorlist?path=free/fedora/updates/43/x86_64/repoview/index.html&protocol=https&redirect=1
 
+# Enable and install OpenH264 first, to help Firefox get installed.
+dnf5 config-manager --set-enabled fedora-cisco-openh264
+dnf5 install -y gstreamer1-plugin-openh264 mozilla-openh264
+
 # this installs a package from fedora repos
 dnf5 install -y \
      abook \
@@ -28,7 +32,6 @@ dnf5 install -y \
      chicken-libs \
      chromium \
      clisp \
-     desktop-backgrounds-kde \
      dictd \
      dictd-server \
      direnv \
@@ -59,7 +62,6 @@ dnf5 install -y \
      kitty-kitten \
      kitty-shell-integration \
      kitty-terminfo \
-     lame \
      lbdb \
      lftp \
      lftp-scripts \
@@ -72,7 +74,6 @@ dnf5 install -y \
      mutt \
      netcat \
      nmap \
-     powerdevil \
      ps_mem \
      qalculate \
      qalculate-qt \
