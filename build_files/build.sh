@@ -43,8 +43,6 @@ dnf5 install -y \
      emacs-notmuch \
      fawltydeps+uv \
      fd-find \
-     fedora-chromium-config-kde \
-     firefox \
      flac \
      flac-devel \
      foot \
