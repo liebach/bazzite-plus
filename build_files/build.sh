@@ -107,6 +107,14 @@ dnf5 -y install ChiPass
 # Disable COPRs so they don't end up enabled on the final image.
 dnf5 -y copr disable xc-34/ChiPass
 
+# Debug.
+printf '\nDEBUG DEBUG DEBUG DEBUG\n'
+printf 'whoami: %s\n' "$(whoami)"
+printf 'id    : %s\n' "$(id)"
+printf 'pwd   : %s\n' "$(pwd)"
+printf 'Environment:\n%s\n' "$(env | sort)"
+printf 'DEBUG DEBUG DEBUG DEBUG\n\n'
+
 # Install Firefox according to https://support.mozilla.org/en-US/kb/install-firefox-linux
 mkdir -p ~/firefox-install && cd ~/firefox-install
 curl --proto '=https' --tlsv1.2 -sSf -O 'https://linux.firefox.com/install-firefox.sh{,.asc}'
