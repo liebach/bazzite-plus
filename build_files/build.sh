@@ -43,7 +43,6 @@ dnf5 install -y \
      emacs-notmuch \
      fawltydeps+uv \
      fd-find \
-     firefox \
      flac \
      flac-devel \
      foot \
