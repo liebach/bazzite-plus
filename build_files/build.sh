@@ -108,7 +108,7 @@ dnf5 -y install ChiPass
 dnf5 -y copr disable xc-34/ChiPass
 
 # Install Firefox according to https://support.mozilla.org/en-US/kb/install-firefox-linux
-mkdir /root/firefox-install && cd /root/firefox-install
+mkdir ~/firefox-install && cd ~/firefox-install
 curl --proto '=https' --tlsv1.2 -sSf -O 'https://linux.firefox.com/install-firefox.sh{,.asc}'
 #gpg --homedir . --no-default-keyring --keyring ./mozilla-release.gpg --keyserver hkps://keys.openpgp.org --recv-keys 14F26682D0916CDD81E37B6D61B7B526D98F0353
 gpg --keyserver hkps://keys.openpgp.org --recv-keys 14F26682D0916CDD81E37B6D61B7B526D98F0353
@@ -116,7 +116,7 @@ gpg --keyserver hkps://keys.openpgp.org --recv-keys 14F26682D0916CDD81E37B6D61B7
 gpgv install-firefox.sh.asc install-firefox.sh
 /bin/sh ./install-firefox.sh --yes
 cd -
-rm -rf /root/firefox-install
+rm -rf ~/firefox-install
 
 systemctl enable dictd
 systemctl enable dnscrypt-proxy.service
